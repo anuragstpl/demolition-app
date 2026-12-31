@@ -84,7 +84,7 @@ export function titleScreen(): Screen {
       const job = await core<JobDef>("job", { n: st.level });
       root.querySelector("#coins-top")!.append(coinRow(st.coins));
       root.querySelector("#title-buttons")!.append(
-        h("button", { class: "btn primary wide big", id: "btn-play", onclick: () => go(jobScreen(st.level)) }, h("span", { html: icon.play }), ` Job ${st.level}`, h("small", {}, ` · ${job.name}`)),
+        h("button", { class: "btn primary wide big", id: "btn-play", onclick: () => go(jobScreen(st.level)) }, h("span", { html: icon.play }), h("span", { class: "two" }, h("b", {}, `Job ${st.level}`), h("small", {}, job.name))),
         h("div", { class: "row" },
           h("button", { class: "btn wide", id: "btn-upgrades", onclick: () => go(upgradesScreen()) }, h("span", { html: ic.up }), " Upgrades"),
           st.level > 1 ? h("button", { class: "btn wide", onclick: () => go(jobsScreen(st)) }, h("span", { html: ic.jobs }), " Jobs") : null,

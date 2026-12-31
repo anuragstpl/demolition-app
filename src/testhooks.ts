@@ -20,6 +20,25 @@ export function installTestHooks(): void {
     core,
     text,
     go: { title: () => go(titleScreen()), upgrades: () => go(upgradesScreen()) },
+    /** Store screenshots: open job `n` (brief), then plan it, then fire, step by step. */
+    async open(n = 1) {
+      go(jobScreen(n));
+      return (await until(() => !!w.__job?.yard && !!document.querySelector("#btn-plan"), 60000)) ? "open" : "no job";
+    },
+    async plan(floor = 0) {
+      const j = w.__job;
+      (document.querySelector("#btn-plan") as HTMLElement | null)?.click();
+      await wait(400);
+      for (const c of j.yard.autoPlan(j.max())) j.yard.toggle(c, j.max());
+      j.yard.setFloor(floor);
+      await wait(700);
+      return "planned";
+    },
+    fire(fast = false) {
+      w.__job.yard.turbo = fast;
+      void w.__job.fire();
+      return "fired";
+    },
     /** Opens job `n`, charges it with a tidy plan and fires. `fast` runs the physics quicker.
      * With `plan` given (column numbers), uses that plan instead. Waits for the results. */
     async auto(n = 1, fast = true, plan?: number[]) {
