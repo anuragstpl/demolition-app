@@ -1,0 +1,6 @@
+1
+"{\"banner\":\"64px\",\"top\":\"48.761906px\",\"text\":\"0\\nDemolition\\nCrew\\n\\nBring it down. Keep it in the lot.\\n\\nJob 1\",\"gl\":true,\"wasm\":\"object\"}"
+"firing blast"
+"Job 1\nCorner Shop\n0\nAll\nG\n1\n2\nback\nstreet\nFire\nClean drop!\nDown to a rubble pile\nNeighbours untouched\n99% of the rubble in the lot (78% wanted)\n\n+100\ncoins\n\nDouble coins\nNext \u00b7 Job 2\nReplay\nAgain\nMenu"
+"Upgrades\n100\nExtra charge\nOne more charge on every job\n150\nBlast mats\nDebris flies out less far\n120\nClean-up crew\nA quarter more coins from every job\n200\n\nCoins come from every building you bring down"
+{"canDouble": true, "clean": 1, "coins": 100, "jobs": 1, "level": 2, "stars": 3, "starsByLevel": [3], "tonnes": 456, "upgrades": [{"have": 0, "max": 3, "price": 150, "what": "extra"}, {"have": 0, "max": 3, "price": 120, "what": "mats"}, {"have": 0, "max": 3, "price": 200, "what": "crew"}]}
