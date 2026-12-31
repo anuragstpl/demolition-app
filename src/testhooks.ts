@@ -24,7 +24,8 @@ export function installTestHooks(): void {
      * With `plan` given (column numbers), uses that plan instead. Waits for the results. */
     async auto(n = 1, fast = true, plan?: number[]) {
       go(jobScreen(n));
-      if (!(await until(() => !!w.__job?.yard))) return "no job";
+      // the physics engine can take a while to start on a slow phone
+      if (!(await until(() => !!w.__job?.yard && !!document.querySelector("#btn-plan"), 60000))) return "no job: " + text();
       const j = w.__job;
       (document.querySelector("#btn-plan") as HTMLElement | null)?.click();
       await wait(400);
