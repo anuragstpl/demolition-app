@@ -1,0 +1,20 @@
+12-31 06:22:37.421  1464  1472 W .gms.persistent: Suspending all threads took: 347.208ms
+12-31 06:22:39.023  1464  3939 I NearbyDiscovery: FastPair: HeadsetPieceImage, grant permission files:0 [CONTEXT service_id=265 ]
+12-31 06:22:39.328  1520  3467 I Ads     : Parental control value is stale. Refreshing.
+12-31 06:22:39.328  1520  3467 W Ads     : Play store is not installed or the service for parental controls is not available.
+12-31 06:22:39.328  1520  3467 I Ads     : Initialized AdMob in container 23.18.18 (190800-535401451)
+12-31 06:22:39.395  4022  4022 D nativeloader:   com_android_adservices: libhpke_jni.so:libtflite_support_classifiers_native.so
+12-31 06:22:40.600  1147  1776 I IPCThreadState: oneway function results for code 2 on binder at 0x74f91eff1560 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-31 06:22:42.237  3891  4337 I Ads     : This request is sent from a test device.
+12-31 06:22:42.661  3891  4467 W Ads     : Invoke Firebase method getInstance error.
+12-31 06:22:42.661  3891  4467 W Ads     : The Google Mobile Ads SDK will not integrate with Firebase. Admob/Firebase integration requires the latest Firebase SDK jar, but Firebase SDK is either missing or out of date
+12-31 06:22:42.704  3891  4337 I Ads     : This request is sent from a test device.
+12-31 06:22:42.821  1108  1552 D LocalBluetoothProfileManager: Adding local HEADSET profile
+12-31 06:22:42.822  1108  1552 D BluetoothHeadset: Binding service...
+12-31 06:22:42.868   537   537 E IPCThreadState: Binder transaction failure: 191360/29189/-22
+12-31 06:22:42.893  3891  4337 I Ads     : This request is sent from a test device.
+12-31 06:22:42.922  1108  1142 D BluetoothHeadset: Proxy object connected
+12-31 06:22:43.442  1108  1552 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.inputmethod.TrackpadSettingsController
+12-31 06:22:43.750  3891  4371 W stpl.demolition: Long monitor contention with owner gads-30 (4399) at void com.google.android.gms.internal.ads.zzaxj.zza()(com.google.android.gms:play-services-ads@@24.4.0:33) waiters=0 in void com.google.android.gms.internal.ads.zzaxj.zza() for 1.027s
+12-31 06:22:43.757  3891  4369 W stpl.demolition: Long monitor contention with owner gads-30 (4399) at void com.google.android.gms.internal.ads.zzaxj.zza()(com.google.android.gms:play-services-ads@@24.4.0:33) waiters=1 in void com.google.android.gms.internal.ads.zzaxj.zza() for 843ms
+12-31 06:22:43.805  1464  1475 W .gms.persistent: Suspending all threads took: 6.150ms

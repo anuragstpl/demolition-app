@@ -1,0 +1,7 @@
+Starting: Intent { cmp=com.anuragstpl.demolition/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.anuragstpl.demolition/.MainActivity
+TotalTime: 1844
+WaitTime: 1851
+Complete
